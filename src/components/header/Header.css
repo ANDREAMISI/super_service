@@ -1,0 +1,155 @@
+.header_container {
+  position: relative;
+  background-image: url(../../assets/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  width: 130px;
+}
+
+.logo img {
+  width: 100%;
+}
+
+.nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #ff9800;
+}
+
+.home {
+  position: relative;
+  padding: 60px;
+}
+
+.home_text {
+  max-width: 600px;
+}
+
+.home_text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.home_text h2 {
+  font-size: 2rem;
+  color: #ff9800;
+  margin-bottom: 20px;
+}
+
+.home_text span {
+  color: white;
+  font-size: 1.4rem;
+}
+
+.home_text p {
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.btn_primary {
+  background: #ff9800;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn_primary:hover {
+  background: #e68900;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  z-index: 3;
+}
+
+
+@media (max-width: 768px) {
+
+  .header {
+    padding: 20px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    backdrop-filter: blur(5px);
+    transform: translateY(-150%);
+    transition: transform 0.4s ease;
+  }
+
+  .nav.active {
+    transform: translateY(0);
+  }
+
+  .nav ul {
+    flex-direction: column;
+    padding: 30px 0;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .home {
+    padding: 30px;
+  }
+
+  .home_text {
+    max-width: 100%;
+  }
+
+  .home_text h1 {
+    font-size: 2rem;
+  }
+
+  .home_text h2 {
+    font-size: 1.5rem;
+  }
+}
